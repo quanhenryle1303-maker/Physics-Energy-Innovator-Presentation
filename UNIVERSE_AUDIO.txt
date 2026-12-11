@@ -1,0 +1,1 @@
+Universe Atlas: original synthesized 40-second looping space-inspired music. All sound effects are synthetic foley, not real recordings. Audio begins after a user gesture. Separate volume sliders and mute are available. Existing CAD, source and educational content retained. Keep portraits private. Native Manim not rerendered.

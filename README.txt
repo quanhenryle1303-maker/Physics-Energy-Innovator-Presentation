@@ -1,0 +1,1 @@
+Open index.html in a modern browser. Offline assets are embedded. The standalone documentation book contains 50 pages. Mary is listed only as Decorator in the local book and profile. The original Canva project has not been edited. Native Manim source is an earlier version. Rehearsal guide is included for teacher-authorized preparation.
